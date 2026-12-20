@@ -67,7 +67,7 @@ Tabs.Jump:Section({
 })
 
 Tabs.Jump:Button({
-    Title = "Bring All Valuable Items",
+    Title = "Become Goliath",
     IconAlign = "Left",
     Icon = "infinity",
     Callback = function()
@@ -77,7 +77,7 @@ Tabs.Jump:Button({
 
 
 Tabs.Jump:Button({
-    Title = "New Auto Bond Farm",
+    Title = "New Fixed Auto Bond Farm",
     IconAlign = "Left",
     Icon = "circle-pound-sterling",
     Callback = function()
